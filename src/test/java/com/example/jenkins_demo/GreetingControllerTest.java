@@ -7,10 +7,9 @@ class GreetingControllerTest {
 
 	@Test
 	void testHello() {
-		GreetingController controller =
-			new GreetingController();
+		GreetingController controller = new GreetingController();
 
-		assertEquals("Hello, Jenkins!",
+		assertEquals("Hello, Jenkins 123!",
 			controller.hello());
 	}
 }
